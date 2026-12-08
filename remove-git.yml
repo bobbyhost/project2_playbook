@@ -1,0 +1,9 @@
+---
+- name: Remove git
+  hosts: webservers
+  become: true
+  tasks:
+    - name: Remove git
+      ansible.builtin.dnf:
+        name: git
+        state: absent
